@@ -1,0 +1,22 @@
+=== Model Comparison (Test Set) ===
+                        Model  Test F1  Precision  Recall
+ bert-base-multilingual-cased   0.5232     0.5875  0.4716
+             xlm-roberta-base   0.3666     0.4581  0.3056
+dbmdz/bert-base-turkish-cased   0.3214     0.4355  0.2546
+
+=== Per-Entity Report: bert-base-multilingual-cased ===
+              precision    recall  f1-score   support
+
+        DATE       0.00      0.00      0.00        12
+         LOC       0.66      0.33      0.44       175
+        MISC       0.00      0.00      0.00        64
+         ORG       0.68      0.24      0.35       109
+         PER       0.57      0.68      0.62       414
+        WORK       0.00      0.00      0.00         2
+
+   micro avg       0.59      0.47      0.52       776
+   macro avg       0.32      0.21      0.23       776
+weighted avg       0.55      0.47      0.48       776
+
+/home/b.serikbay/.conda/envs/darkhan/lib/python3.11/site-packages/seqeval/metrics/v1.py:57: UndefinedMetricWarning: Precision and F-score are ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))

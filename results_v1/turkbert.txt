@@ -1,0 +1,49 @@
+============================================================
+Training: dbmdz/bert-base-turkish-cased
+============================================================
+Map: 100%|██████████| 1395/1395 [00:00<00:00, 6780.25 examples/s]
+Map: 100%|██████████| 299/299 [00:00<00:00, 7160.21 examples/s]
+Map: 100%|██████████| 300/300 [00:00<00:00, 6312.51 examples/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 6578.96it/s]
+[transformers] BertForTokenClassification LOAD REPORT from: dbmdz/bert-base-turkish-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+bert.pooler.dense.bias                     | UNEXPECTED | 
+bert.pooler.dense.weight                   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[transformers] warmup_ratio is deprecated and will be removed in v5.2. Use `warmup_steps` instead.
+ [110/110 00:35, Epoch 5/5]
+Epoch	Training Loss	Validation Loss	F1	Precision	Recall
+1	No log	0.781176	0.000000	0.000000	0.000000
+2	No log	0.638391	0.069429	0.121094	0.048666
+3	1.852529	0.557370	0.283951	0.411940	0.216641
+4	1.852529	0.524609	0.315789	0.444444	0.244898
+5	1.074923	0.521911	0.314779	0.404938	0.257457
+/home/b.serikbay/.conda/envs/darkhan/lib/python3.11/site-packages/seqeval/metrics/v1.py:57: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, msg_start, len(result))
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.65it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.65it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.70it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.47it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.74it/s]
+ [5/5 00:00]
+Training Loss	Validation Loss	Epoch	F1	Precision	Recall
+1.074923	0.488833	5	0.321353	0.435530	0.254606
+
+Test results for dbmdz/bert-base-turkish-cased:
+  F1:        0.3214
+  Precision: 0.4355
+  Recall:    0.2546
+Writing model shards: 100%|██████████| 1/1 [00:00<00:

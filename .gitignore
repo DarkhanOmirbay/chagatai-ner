@@ -1,0 +1,34 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets
+.env
+
+# Fine-tuned model weights (too large for a plain git repo; not part of this upload)
+mbert/
+
+# Unrelated skill scaffolding
+senior-ml-engineer/
+
+# OS
+.DS_Store
+
+# Root-level duplicates of organized copies under data/
+/processed_results.xlsx
+/normalization_report.txt
+/pf_detection_report.txt
+/pf_verification_report.txt
+
+# Personal scratch notes, not part of the training pipeline
+/advice.txt
+/info.txt
+/paper_prompt.txt
+/v4_results.txt

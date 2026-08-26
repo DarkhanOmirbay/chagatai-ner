@@ -1,0 +1,67 @@
+============================================================
+Training: xlm-roberta-base
+============================================================
+Map: 100%|██████████| 2641/2641 [00:00<00:00, 7207.25 examples/s]
+Map: 100%|██████████| 566/566 [00:00<00:00, 6357.88 examples/s]
+Map: 100%|██████████| 567/567 [00:00<00:00, 7371.82 examples/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 3622.39it/s]
+[transformers] XLMRobertaForTokenClassification LOAD REPORT from: xlm-roberta-base
+Key                         | Status     | 
+----------------------------+------------+-
+lm_head.dense.bias          | UNEXPECTED | 
+lm_head.layer_norm.weight   | UNEXPECTED | 
+roberta.pooler.dense.weight | UNEXPECTED | 
+lm_head.bias                | UNEXPECTED | 
+lm_head.dense.weight        | UNEXPECTED | 
+roberta.pooler.dense.bias   | UNEXPECTED | 
+lm_head.layer_norm.bias     | UNEXPECTED | 
+classifier.bias             | MISSING    | 
+classifier.weight           | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  Frozen bottom 8 encoder layers
+Phase 1: 2 epochs — bottom 8 layers frozen
+ [84/84 00:19, Epoch 2/2]
+Epoch	Training Loss	Validation Loss	F1	Precision	Recall
+1	No log	2.754301	0.025220	0.014049	0.123122
+2	5.499162	2.741597	0.025562	0.014239	0.124791
+Phase 2: 13 epochs — all layers unfrozen
+ [546/546 03:18, Epoch 13/13]
+Epoch	Training Loss	Validation Loss	F1	Precision	Recall
+1	No log	2.702025	0.026996	0.015042	0.131469
+2	5.405076	2.607603	0.042521	0.025378	0.131052
+3	5.113538	2.432128	0.071906	0.041957	0.251252
+4	4.660762	2.231309	0.098380	0.058107	0.320534
+5	4.215141	2.078512	0.120639	0.072370	0.362270
+6	3.849178	1.930472	0.127191	0.075520	0.402755
+7	3.849178	1.816832	0.144004	0.087423	0.408180
+8	3.497446	1.725978	0.169166	0.105974	0.419032
+9	3.383143	1.669501	0.167458	0.104154	0.426962
+10	3.153397	1.604418	0.176605	0.110827	0.434474
+11	3.063466	1.569361	0.173723	0.108803	0.430718
+12	3.037058	1.544673	0.180587	0.113641	0.439482
+13	3.037058	1.535906	0.180185	0.113323	0.439482
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.62s/it]
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.49s/it]
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.55s/it]
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.53s/it]
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.48s/it]
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.54s/it]
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.47s/it]
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.65s/it]
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.49s/it]
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.60s/it]
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.56s/it]
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.67s/it]
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.57s/it]
+ [9/9 00:00]
+Training Loss	Validation Loss	Epoch	F1	Precision	Recall
+3.037058	1.460867	13	0.197830	0.125710	0.464072
+
+Test results for xlm-roberta-base:
+  F1:        0.1978
+  Precision: 0.1257
+  Recall:    0.4641
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.53s/it]

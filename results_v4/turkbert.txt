@@ -1,0 +1,65 @@
+============================================================
+Training: dbmdz/bert-base-turkish-cased
+============================================================
+Map: 100%|██████████| 1817/1817 [00:00<00:00, 4721.14 examples/s]
+Map: 100%|██████████| 389/389 [00:00<00:00, 5381.61 examples/s]
+Map: 100%|██████████| 390/390 [00:00<00:00, 5520.65 examples/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 3898.66it/s]
+[transformers] BertForTokenClassification LOAD REPORT from: dbmdz/bert-base-turkish-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+bert.pooler.dense.bias                     | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+bert.pooler.dense.weight                   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Frozen bottom 8 encoder layers
+ [58/58 00:13, Epoch 2/2]
+Epoch	Training Loss	Validation Loss	F1	Precision	Recall
+1	No log	2.529457	0.018545	0.010538	0.077209
+2	5.032706	1.714385	0.002901	0.006579	0.001860
+Unfrozen all — running 13 more epochs
+ [377/377 02:03, Epoch 13/13]
+Epoch	Training Loss	Validation Loss	F1	Precision	Recall
+1	No log	1.031801	0.000000	0.000000	0.000000
+2	2.435645	0.784794	0.000000	0.000000	0.000000
+3	2.435645	0.691441	0.011956	0.072917	0.006512
+4	1.515089	0.625902	0.110617	0.174699	0.080930
+5	1.515089	0.598675	0.279736	0.342780	0.236279
+6	1.263274	0.539054	0.314732	0.393305	0.262326
+7	1.153585	0.502969	0.341801	0.450533	0.275349
+8	1.153585	0.489105	0.367209	0.463173	0.304186
+9	1.038910	0.518073	0.375240	0.387512	0.363721
+10	1.038910	0.477321	0.408250	0.473039	0.359070
+11	0.999748	0.485209	0.402185	0.431310	0.376744
+12	0.999748	0.469940	0.417695	0.467204	0.377674
+13	0.964147	0.469003	0.417391	0.463636	0.379535
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.68it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.70it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.69it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.62it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.60it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.61it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.45it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.74it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.56it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.41it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.16it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.42it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.13it/s]
+ [7/7 00:00]
+Training Loss	Validation Loss	Epoch	F1	Precision	Recall
+0.964147	0.522162	13	0.393551	0.428277	0.364035
+
+Test  F1: 0.3936  P: 0.4283  R: 0.3640
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.12it/s]

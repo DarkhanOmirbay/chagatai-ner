@@ -1,0 +1,23 @@
+Input: چنکز خان نینک ایکنچی اوغلی چغتای خان نینک اولادیندین ماور النهر دا پادشاهلق قيلغانلارنينک ذکری
+
+Entities found:
+  [PER] 'چن' (score: 0.884)
+  [PER] 'ک' (score: 0.624)
+  [PER] 'ز خان' (score: 0.635)
+  [PER] 'ایک' (score: 0.234)
+  [MISC] 'نچی' (score: 0.241)
+  [PER] 'اوغل' (score: 0.240)
+  [MISC] 'ی' (score: 0.291)
+  [PER] 'چغت' (score: 0.578)
+  [MISC] 'ای' (score: 0.242)
+  [PER] 'خان' (score: 0.741)
+  [MISC] 'اولادیندین' (score: 0.298)
+  [LOC] 'ما' (score: 0.511)
+  [LOC] 'ور الن' (score: 0.443)
+  [LOC] 'هر' (score: 0.367)
+  [MISC] 'دا' (score: 0.284)
+  [MISC] 'پادشاهلق' (score: 0.706)
+  [LOC] '' (score: 0.257)
+  [PER] 'قيل' (score: 0.612)
+  [PER] 'غان' (score: 0.280)
+  [MISC] 'لار' (score: 0.580)

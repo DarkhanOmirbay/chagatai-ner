@@ -1,0 +1,27 @@
+Arabic Presentation Forms — detection report
+============================================
+Scope: processed_results.xlsx
+Ranges: U+FB50–U+FDFF (Forms-A), U+FE70–U+FEFF (Forms-B)
+
+Total occurrences:             19
+Unique problematic characters: 17
+
+Char  Codepoint NFKC   Count  Name                                   Examples
+----------------------------------------------------------------------------------------------------
+ﻪ     U+FEEA    ه          2  ARABIC LETTER HEH FINAL FORM           (ﻪﺑﺮﺎﺣﻣ), (ﻪﺒﻃﺧ)
+ﺮ     U+FEAE    ر          2  ARABIC LETTER REH FINAL FORM           (ﻪﺑﺮﺎﺣﻣ), (ﻩﺮﺍﻭﻬﻜ)
+ﺑ     U+FE91    ب          1  ARABIC LETTER BEH INITIAL FORM         (ﻪﺑﺮﺎﺣﻣ)
+ﺎ     U+FE8E    ا          1  ARABIC LETTER ALEF FINAL FORM          (ﻪﺑﺮﺎﺣﻣ)
+ﺣ     U+FEA3    ح          1  ARABIC LETTER HAH INITIAL FORM         (ﻪﺑﺮﺎﺣﻣ)
+ﻣ     U+FEE3    م          1  ARABIC LETTER MEEM INITIAL FORM        (ﻪﺑﺮﺎﺣﻣ)
+ﻞ     U+FEDE    ل          1  ARABIC LETTER LAM FINAL FORM           (ﻞﺯﻋ)
+ﺯ     U+FEAF    ز          1  ARABIC LETTER ZAIN ISOLATED FORM       (ﻞﺯﻋ)
+ﻋ     U+FECB    ع          1  ARABIC LETTER AIN INITIAL FORM         (ﻞﺯﻋ)
+ﺒ     U+FE92    ب          1  ARABIC LETTER BEH MEDIAL FORM          (ﻪﺒﻃﺧ)
+ﻃ     U+FEC3    ط          1  ARABIC LETTER TAH INITIAL FORM         (ﻪﺒﻃﺧ)
+ﺧ     U+FEA7    خ          1  ARABIC LETTER KHAH INITIAL FORM        (ﻪﺒﻃﺧ)
+ﻩ     U+FEE9    ه          1  ARABIC LETTER HEH ISOLATED FORM        (ﻩﺮﺍﻭﻬﻜ)
+ﺍ     U+FE8D    ا          1  ARABIC LETTER ALEF ISOLATED FORM       (ﻩﺮﺍﻭﻬﻜ)
+ﻭ     U+FEED    و          1  ARABIC LETTER WAW ISOLATED FORM        (ﻩﺮﺍﻭﻬﻜ)
+ﻬ     U+FEEC    ه          1  ARABIC LETTER HEH MEDIAL FORM          (ﻩﺮﺍﻭﻬﻜ)
+ﻜ     U+FEDC    ك          1  ARABIC LETTER KAF MEDIAL FORM          (ﻩﺮﺍﻭﻬﻜ)

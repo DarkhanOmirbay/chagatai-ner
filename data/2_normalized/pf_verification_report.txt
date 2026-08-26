@@ -1,0 +1,30 @@
+Arabic Presentation Forms — verification report
+==============================================
+Input scope:    processed_results.xlsx
+Output:         data/2_normalized/processed_results.xlsx
+
+Units scanned:  1093
+Units modified: 5
+Tokens modified:   7
+Residual Presentation Forms after NFKC: 0  [PASS ✓]
+
+Before / after (changed tokens):
+  [Sheet1!E5]
+      - اُوَّلکی
+      + اُوَّلکی
+  [Sheet1!F5]
+      - اُوَّلکی
+      + اُوَّلکی
+  [Sheet1!G5]
+      - اُوَّلکی
+      + اُوَّلکی
+  [Sheet1!C93]
+      - (ﻪﺑﺮﺎﺣﻣ)
+      + (هبراحم)
+  [Sheet1!C94]
+      - (ﻞﺯﻋ)
+      + (لزع)
+      - (ﻪﺒﻃﺧ)
+      + (هبطخ)
+      - (ﻩﺮﺍﻭﻬﻜ)
+      + (هراوهك)

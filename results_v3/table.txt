@@ -1,0 +1,21 @@
+=== Model Comparison v3 (Test Set) ===
+                        Model  Test F1  Precision  Recall
+            xlm-roberta-large   0.2331     0.1510  0.5107
+ bert-base-multilingual-cased   0.2306     0.1531  0.4666
+             xlm-roberta-base   0.1978     0.1257  0.4641
+dbmdz/bert-base-turkish-cased   0.1264     0.0762  0.3702
+
+=== Per-Entity Report: xlm-roberta-large ===
+              precision    recall  f1-score   support
+
+        DATE       0.02      0.26      0.03        42
+       EVENT       0.00      0.00      0.00         0
+         LOC       0.10      0.41      0.16       471
+        MISC       0.09      0.39      0.14       315
+         ORG       0.10      0.55      0.17       302
+         PER       0.33      0.58      0.42      1205
+        WORK       0.10      0.67      0.17         3
+
+   micro avg       0.15      0.51      0.23      2338
+   macro avg       0.10      0.41      0.16      2338
+weighted avg       0.21      0.51      0.29      2338

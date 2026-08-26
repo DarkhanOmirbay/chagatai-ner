@@ -1,0 +1,71 @@
+============================================================
+Training: bert-base-multilingual-cased
+============================================================
+Map: 100%|██████████| 2641/2641 [00:00<00:00, 7601.47 examples/s]
+Map: 100%|██████████| 566/566 [00:00<00:00, 6451.81 examples/s]
+Map: 100%|██████████| 567/567 [00:00<00:00, 7312.56 examples/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 4633.73it/s]
+[transformers] BertForTokenClassification LOAD REPORT from: bert-base-multilingual-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+bert.pooler.dense.weight                   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+bert.pooler.dense.bias                     | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  Frozen bottom 8 encoder layers
+Phase 1: 2 epochs — bottom 8 layers frozen
+ [84/84 00:18, Epoch 2/2]
+Epoch	Training Loss	Validation Loss	F1	Precision	Recall
+1	No log	2.658299	0.027139	0.015682	0.100761
+2	5.328743	2.610178	0.031539	0.018563	0.104792
+Phase 2: 13 epochs — all layers unfrozen
+ [546/546 02:56, Epoch 13/13]
+Epoch	Training Loss	Validation Loss	F1	Precision	Recall
+1	No log	2.547578	0.040581	0.024419	0.120018
+2	5.034702	2.293384	0.089819	0.053940	0.268249
+3	4.631895	1.875915	0.101333	0.061344	0.291088
+4	3.768533	1.538354	0.180575	0.115948	0.407971
+5	3.160216	1.329515	0.164123	0.102334	0.414241
+6	2.662190	1.184584	0.187751	0.120171	0.429019
+7	2.662190	1.068401	0.197401	0.126250	0.452306
+8	2.343894	0.980780	0.220320	0.143655	0.472459
+9	2.120666	0.953368	0.206904	0.134012	0.453650
+10	1.953828	0.888794	0.218990	0.143192	0.465293
+11	1.867800	0.855470	0.225748	0.148393	0.471563
+12	1.775157	0.838334	0.224477	0.146908	0.475593
+13	1.775157	0.831710	0.224955	0.147361	0.475146
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.07it/s]
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.33s/it]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.03it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.01it/s]
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.02s/it]
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.02s/it]
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.14s/it]
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.01s/it]
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.04s/it]
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.00s/it]
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.61s/it]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.00it/s]
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.00s/it]
+[transformers] There were missing keys in the checkpoint model loaded: ['bert.embeddings.LayerNorm.weight', 'bert.embeddings.LayerNorm.bias', 'bert.encoder.layer.0.attention.output.LayerNorm.weight', 'bert.encoder.layer.0.attention.output.LayerNorm.bias', 'bert.encoder.layer.0.output.LayerNorm.weight', 'bert.encoder.layer.0.output.LayerNorm.bias', 'bert.encoder.layer.1.attention.output.LayerNorm.weight', 'bert.encoder.layer.1.attention.output.LayerNorm.bias', 'bert.encoder.layer.1.output.LayerNorm.weight', 'bert.encoder.layer.1.output.LayerNorm.bias', 'bert.encoder.layer.2.attention.output.LayerNorm.weight', 'bert.encoder.layer.2.attention.output.LayerNorm.bias', 'bert.encoder.layer.2.output.LayerNorm.weight', 'bert.encoder.layer.2.output.LayerNorm.bias', 'bert.encoder.layer.3.attention.output.LayerNorm.weight', 'bert.encoder.layer.3.attention.output.LayerNorm.bias', 'bert.encoder.layer.3.output.LayerNorm.weight', 'bert.encoder.layer.3.output.LayerNorm.bias', 'bert.encoder.layer.4.attention.output.LayerNorm.weight', 'bert.encoder.layer.4.attention.output.LayerNorm.bias', 'bert.encoder.layer.4.output.LayerNorm.weight', 'bert.encoder.layer.4.output.LayerNorm.bias', 'bert.encoder.layer.5.attention.output.LayerNorm.weight', 'bert.encoder.layer.5.attention.output.LayerNorm.bias', 'bert.encoder.layer.5.output.LayerNorm.weight', 'bert.encoder.layer.5.output.LayerNorm.bias', 'bert.encoder.layer.6.attention.output.LayerNorm.weight', 'bert.encoder.layer.6.attention.output.LayerNorm.bias', 'bert.encoder.layer.6.output.LayerNorm.weight', 'bert.encoder.layer.6.output.LayerNorm.bias', 'bert.encoder.layer.7.attention.output.LayerNorm.weight', 'bert.encoder.layer.7.attention.output.LayerNorm.bias', 'bert.encoder.layer.7.output.LayerNorm.weight', 'bert.encoder.layer.7.output.LayerNorm.bias', 'bert.encoder.layer.8.attention.output.LayerNorm.weight', 'bert.encoder.layer.8.attention.output.LayerNorm.bias', 'bert.encoder.layer.8.output.LayerNorm.weight', 'bert.encoder.layer.8.output.LayerNorm.bias', 'bert.encoder.layer.9.attention.output.LayerNorm.weight', 'bert.encoder.layer.9.attention.output.LayerNorm.bias', 'bert.encoder.layer.9.output.LayerNorm.weight', 'bert.encoder.layer.9.output.LayerNorm.bias', 'bert.encoder.layer.10.attention.output.LayerNorm.weight', 'bert.encoder.layer.10.attention.output.LayerNorm.bias', 'bert.encoder.layer.10.output.LayerNorm.weight', 'bert.encoder.layer.10.output.LayerNorm.bias', 'bert.encoder.layer.11.attention.output.LayerNorm.weight', 'bert.encoder.layer.11.attention.output.LayerNorm.bias', 'bert.encoder.layer.11.output.LayerNorm.weight', 'bert.encoder.layer.11.output.LayerNorm.bias'].
+[transformers] There were unexpected keys in the checkpoint model loaded: ['bert.embeddings.LayerNorm.beta', 'bert.embeddings.LayerNorm.gamma', 'bert.encoder.layer.0.attention.output.LayerNorm.beta', 'bert.encoder.layer.0.attention.output.LayerNorm.gamma', 'bert.encoder.layer.0.output.LayerNorm.beta', 'bert.encoder.layer.0.output.LayerNorm.gamma', 'bert.encoder.layer.1.attention.output.LayerNorm.beta', 'bert.encoder.layer.1.attention.output.LayerNorm.gamma', 'bert.encoder.layer.1.output.LayerNorm.beta', 'bert.encoder.layer.1.output.LayerNorm.gamma', 'bert.encoder.layer.2.attention.output.LayerNorm.beta', 'bert.encoder.layer.2.attention.output.LayerNorm.gamma', 'bert.encoder.layer.2.output.LayerNorm.beta', 'bert.encoder.layer.2.output.LayerNorm.gamma', 'bert.encoder.layer.3.attention.output.LayerNorm.beta', 'bert.encoder.layer.3.attention.output.LayerNorm.gamma', 'bert.encoder.layer.3.output.LayerNorm.beta', 'bert.encoder.layer.3.output.LayerNorm.gamma', 'bert.encoder.layer.4.attention.output.LayerNorm.beta', 'bert.encoder.layer.4.attention.output.LayerNorm.gamma', 'bert.encoder.layer.4.output.LayerNorm.beta', 'bert.encoder.layer.4.output.LayerNorm.gamma', 'bert.encoder.layer.5.attention.output.LayerNorm.beta', 'bert.encoder.layer.5.attention.output.LayerNorm.gamma', 'bert.encoder.layer.5.output.LayerNorm.beta', 'bert.encoder.layer.5.output.LayerNorm.gamma', 'bert.encoder.layer.6.attention.output.LayerNorm.beta', 'bert.encoder.layer.6.attention.output.LayerNorm.gamma', 'bert.encoder.layer.6.output.LayerNorm.beta', 'bert.encoder.layer.6.output.LayerNorm.gamma', 'bert.encoder.layer.7.attention.output.LayerNorm.beta', 'bert.encoder.layer.7.attention.output.LayerNorm.gamma', 'bert.encoder.layer.7.output.LayerNorm.beta', 'bert.encoder.layer.7.output.LayerNorm.gamma', 'bert.encoder.layer.8.attention.output.LayerNorm.beta', 'bert.encoder.layer.8.attention.output.LayerNorm.gamma', 'bert.encoder.layer.8.output.LayerNorm.beta', 'bert.encoder.layer.8.output.LayerNorm.gamma', 'bert.encoder.layer.9.attention.output.LayerNorm.beta', 'bert.encoder.layer.9.attention.output.LayerNorm.gamma', 'bert.encoder.layer.9.output.LayerNorm.beta', 'bert.encoder.layer.9.output.LayerNorm.gamma', 'bert.encoder.layer.10.attention.output.LayerNorm.beta', 'bert.encoder.layer.10.attention.output.LayerNorm.gamma', 'bert.encoder.layer.10.output.LayerNorm.beta', 'bert.encoder.layer.10.output.LayerNorm.gamma', 'bert.encoder.layer.11.attention.output.LayerNorm.beta', 'bert.encoder.layer.11.attention.output.LayerNorm.gamma', 'bert.encoder.layer.11.output.LayerNorm.beta', 'bert.encoder.layer.11.output.LayerNorm.gamma'].
+ [9/9 00:00]
+Training Loss	Validation Loss	Epoch	F1	Precision	Recall
+1.775157	0.893616	13	0.230550	0.153101	0.466574
+
+Test results for bert-base-multilingual-cased:
+  F1:        0.2306
+  Precision: 0.1531
+  Recall:    0.4666
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.01it/s]

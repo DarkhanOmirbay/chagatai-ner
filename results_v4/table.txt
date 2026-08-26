@@ -1,0 +1,20 @@
+=== Model Comparison v4 ===
+                        Model     F1  Precision  Recall
+ bert-base-multilingual-cased 0.5947     0.5901  0.5995
+            xlm-roberta-large 0.5528     0.5996  0.5128
+             xlm-roberta-base 0.4189     0.5120  0.3544
+dbmdz/bert-base-turkish-cased 0.3936     0.4283  0.3640
+
+=== Per-Entity Report: bert-base-multilingual-cased ===
+              precision    recall  f1-score   support
+
+        DATE       0.34      0.21      0.26        56
+         LOC       0.52      0.63      0.57       327
+        MISC       0.46      0.14      0.22       231
+         ORG       0.52      0.50      0.51       177
+         PER       0.65      0.78      0.71       774
+        WORK       0.00      0.00      0.00         3
+
+   micro avg       0.59      0.60      0.59      1568
+   macro avg       0.42      0.38      0.38      1568
+weighted avg       0.57      0.60      0.57      1568
